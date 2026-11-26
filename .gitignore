@@ -1,0 +1,8 @@
+# Ferramentas locais
+.impeccable/
+.claude/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
